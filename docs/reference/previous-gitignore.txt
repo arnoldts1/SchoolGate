@@ -1,0 +1,32 @@
+# dependencies
+node_modules
+
+# environment
+.env
+.env.*
+!.env.example
+
+# build output
+dist
+dist-ssr
+.output
+.wrangler
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.local
+*.sw?
+
+# local export artefacts
+export/*.zip
+export/tmp

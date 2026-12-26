@@ -1,0 +1,47 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "staff_role": {
+      "type": "string",
+      "enum": [
+        "administrator",
+        "leader",
+        "gate_operator",
+        "student"
+      ],
+      "enumColors": [
+        "red",
+        "blue",
+        "purple",
+        "gray"
+      ],
+      "description": "SchoolGate role. Locked so only administrators (or trusted backend functions) can set it.",
+      "rls": {
+        "update": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "student_id": {
+      "type": "string",
+      "description": "Links a student portal account to its student record.",
+      "rls": {
+        "update": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "phone": {
+      "type": "string"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

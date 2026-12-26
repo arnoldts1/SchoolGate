@@ -1,0 +1,174 @@
+{
+  "name": "StudentPermission",
+  "type": "object",
+  "properties": {
+    "permission_code": {
+      "type": "string",
+      "description": "Human readable permission reference"
+    },
+    "student_id": {
+      "type": "string"
+    },
+    "student_user_id": {
+      "type": "string",
+      "description": "Portal account of the student, so they can read their own permissions"
+    },
+    "student_name": {
+      "type": "string"
+    },
+    "student_number": {
+      "type": "string"
+    },
+    "class_name": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "permission_type": {
+      "type": "string",
+      "enum": [
+        "short",
+        "going_home",
+        "long_term",
+        "emergency",
+        "special"
+      ],
+      "enumColors": [
+        "blue",
+        "purple",
+        "blue",
+        "red",
+        "gray"
+      ]
+    },
+    "custom_type": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "departure_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expected_return_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "revoked",
+        "expired",
+        "completed",
+        "cancelled"
+      ],
+      "enumColors": [
+        "green",
+        "red",
+        "gray",
+        "blue",
+        "gray"
+      ],
+      "default": "approved"
+    },
+    "approved_by": {
+      "type": "string"
+    },
+    "approved_by_name": {
+      "type": "string"
+    },
+    "approved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "revoked_by": {
+      "type": "string"
+    },
+    "revoked_by_name": {
+      "type": "string"
+    },
+    "revoked_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "revocation_reason": {
+      "type": "string"
+    },
+    "is_sample": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "student_id",
+    "permission_type",
+    "departure_at",
+    "expected_return_at"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "gate_operator"
+          }
+        },
+        {
+          "data.student_user_id": "{{user.id}}"
+        }
+      ]
+    },
+    "create": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

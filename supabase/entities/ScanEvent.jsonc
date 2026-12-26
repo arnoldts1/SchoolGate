@@ -1,0 +1,151 @@
+{
+  "name": "ScanEvent",
+  "type": "object",
+  "properties": {
+    "uid": {
+      "type": "string"
+    },
+    "student_id": {
+      "type": "string"
+    },
+    "student_name": {
+      "type": "string"
+    },
+    "student_number": {
+      "type": "string"
+    },
+    "class_name": {
+      "type": "string"
+    },
+    "checkpoint_id": {
+      "type": "string"
+    },
+    "checkpoint_name": {
+      "type": "string"
+    },
+    "operator_id": {
+      "type": "string"
+    },
+    "operator_name": {
+      "type": "string"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "exit",
+        "entry",
+        "unknown",
+        "discrepancy"
+      ],
+      "enumColors": [
+        "blue",
+        "green",
+        "gray",
+        "amber"
+      ]
+    },
+    "outcome": {
+      "type": "string"
+    },
+    "verification_result": {
+      "type": "string",
+      "enum": [
+        "authorized",
+        "denied",
+        "info"
+      ],
+      "enumColors": [
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    "failure_reason": {
+      "type": "string"
+    },
+    "permission_id": {
+      "type": "string"
+    },
+    "movement_id": {
+      "type": "string"
+    },
+    "confirmed": {
+      "type": "boolean",
+      "default": false
+    },
+    "note": {
+      "type": "string"
+    },
+    "is_sample": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "outcome"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "gate_operator"
+          }
+        }
+      ]
+    },
+    "create": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "gate_operator"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "gate_operator"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

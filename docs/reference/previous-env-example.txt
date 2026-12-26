@@ -1,0 +1,19 @@
+# SchoolGate — environment template
+# Copy to `.env` and fill in the real values. Never commit `.env`.
+# Only variables prefixed with VITE_ are exposed to the browser bundle.
+
+# ---------------------------------------------------------------------------
+# Base44 project the app reads and writes through @base44/sdk (required)
+# ---------------------------------------------------------------------------
+# Project identifier, e.g. 6aeb98b1a2845cb79baf1b19
+VITE_BASE44_APP_ID=
+# Public base URL of the platform API, e.g. https://api.base44.com
+VITE_BASE44_APP_BASE_URL=
+# Optional: pin a deployed functions version for backend function calls
+VITE_BASE44_FUNCTIONS_VERSION=
+
+# ---------------------------------------------------------------------------
+# Build-time options (Node process env, not exposed to the browser)
+# ---------------------------------------------------------------------------
+# "true" enables the legacy @/integrations and @/entities import aliases
+BASE44_LEGACY_SDK_IMPORTS=false

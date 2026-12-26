@@ -1,0 +1,1857 @@
+{
+  "project": {
+    "name": "SchoolGate",
+    "version": "1.0.0",
+    "architecture": "Static React single-page app talking to the Base44 platform SDK; no custom server"
+  },
+  "snapshot_folder": "SCHOOLGATE_COMPLETE_PROJECT_SNAPSHOT",
+  "generated_at": "2026-12-26T18:03:00.218Z",
+  "status": "migration-implementation-complete",
+  "excludes": [
+    "MANIFEST.json"
+  ],
+  "counts": {
+    "files": 215,
+    "bytes": 1243146,
+    "pages": 24,
+    "components": 93,
+    "libModules": 28,
+    "hooks": 4,
+    "styles": 1,
+    "tables": 13,
+    "relationships": 26,
+    "integrations": 3,
+    "routes": 22,
+    "featuresImplemented": 23,
+    "featuresPartial": 0,
+    "featuresMissing": 0
+  },
+  "migration": {
+    "tables": 13,
+    "policies": 51,
+    "indexes": 25,
+    "entity_schemas": 13,
+    "files_using_platform_sdk": 16
+  },
+  "totals": {
+    "files": 260,
+    "bytes": 1375355,
+    "generated": 259,
+    "copied": 0
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 584,
+      "sha256": "18df30a9b816c9bc4a31de77f92ed9f9e205da150c1fe31fe20066b3f677228b",
+      "category": "config",
+      "source": "migration"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 120,
+      "sha256": "723966458b93d5d5c878e9159333ccea63860c059b77cf8c9d712bbcbfc32be8",
+      "category": "config",
+      "source": "migration"
+    },
+    {
+      "path": ".nvmrc",
+      "bytes": 2,
+      "sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+      "category": "config",
+      "source": "migration"
+    },
+    {
+      "path": "assets/README.md",
+      "bytes": 496,
+      "sha256": "f09581eff34cb80ceeb348f23a7cef5742a187933fbfc45d6b68935baaa2ae36",
+      "category": "assets",
+      "source": "migration"
+    },
+    {
+      "path": "backend/base44/base44-config.jsonc",
+      "bytes": 185,
+      "sha256": "374b3ee51fce2ba718cb6e629bd7115c301ee2a82c8e2445d1d700f5aa994a26",
+      "category": "backend",
+      "source": "migration"
+    },
+    {
+      "path": "backend/integrations/README.md",
+      "bytes": 659,
+      "sha256": "1ca89d70107e89848018f6cf9fe9f9f46135c4a0b438a278532d51793ef67088",
+      "category": "backend",
+      "source": "migration"
+    },
+    {
+      "path": "backend/README.md",
+      "bytes": 1249,
+      "sha256": "10c4c36db747626079d0031870b95c7c513baf43784ffad912ec37d19642437a",
+      "category": "backend",
+      "source": "migration"
+    },
+    {
+      "path": "backend/supabase/dataClient.js",
+      "bytes": 7383,
+      "sha256": "a94685c5b40fb5f6b53893fc2824bdf071bf864401994d5c93877a2c8bc78d69",
+      "category": "backend",
+      "source": "migration"
+    },
+    {
+      "path": "backend/supabase/README.md",
+      "bytes": 935,
+      "sha256": "615bf1c9c6112e210bc81387973dceafad9c297e4a53758323d5713673c1335b",
+      "category": "backend",
+      "source": "migration"
+    },
+    {
+      "path": "docs/API_DOCUMENTATION.md",
+      "bytes": 3780,
+      "sha256": "947006941b9e17253b3702dbb3eefab33bfb4824235e5a962972f95dcd94c8e3",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/BASE44_DEPENDENCIES.md",
+      "bytes": 4370,
+      "sha256": "8adb2756a939ecaaa8424063c003623a28d017d953af5d1cbebe750c374222bf",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/DATABASE_SETUP.md",
+      "bytes": 2807,
+      "sha256": "6024af52bc51c0fefe0320aebf3714d050173ff81b7ae02bba254caa479af8df",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/DEPLOYMENT.md",
+      "bytes": 1835,
+      "sha256": "511a5b88d4347578d025af28f7298e392c1fcc2950864cfbe2c8fddc30004339",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/ENVIRONMENT_VARIABLES.md",
+      "bytes": 1495,
+      "sha256": "e44f1b5c9e97634c94be43174a92f882a19d19f058fb6f141ba5aed159e5bbf4",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/FEATURE_INVENTORY.md",
+      "bytes": 10006,
+      "sha256": "1cfa658fc89dfef9491661cb36dd991610900286adb0466e99d9c9673d82273d",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/FINAL_MIGRATION_REPORT.md",
+      "bytes": 2696,
+      "sha256": "47efd90b1219ede64374b385db7dd7bd03c1f884ea00a8ec6a34b4e68fb3892f",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/GITHUB_VERCEL.md",
+      "bytes": 1452,
+      "sha256": "a37f0f4ef67489a8aa4025c8d3d959198c52c887826db5a03c2952364f3191fc",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "bytes": 1813,
+      "sha256": "d53e1b8a76bcffc7de9ff8ccb0b281c1d68d2c2a1ce886858116687534a0c9bf",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/MIGRATION_AUDIT.md",
+      "bytes": 2763,
+      "sha256": "e0cdbdd4f5d351a1b2af419be1ec97f0792da90ee4d06607488ee75bb3cffedf",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/MIGRATION_CHECKLIST.md",
+      "bytes": 830,
+      "sha256": "85716a77ff35d4b9b53fe0e56006803677993799d3a2c5657c005cc596d272a0",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/MIGRATION_REPORT.md",
+      "bytes": 3468,
+      "sha256": "ba0ed342df098f9a32ad6495b69560c66d8b2cd3d3f1ca8222756973d865243a",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/AGENTS.md",
+      "bytes": 1592,
+      "sha256": "e2c30f526e2bf4cc7bf0e53d396ca8306269a19040a5b5b90a2e5c6ceb9b93be",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/API_DOCUMENTATION.md",
+      "bytes": 3333,
+      "sha256": "414c28b347db903f4d6a61ed81f4ae126fffedb4165e72880d83038568cee2c3",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/AUTHENTICATION_SETUP.md",
+      "bytes": 2480,
+      "sha256": "b1e123e983246c6a8afd4934ebde70b11c03c23707c251f55f8b796c9db58fa3",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/CHANGELOG.md",
+      "bytes": 1234,
+      "sha256": "88bfaf902c70e259f2ce3a5872a5ba618c61961679d95c39283f1992ac39749f",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/CLAUDE.md",
+      "bytes": 57,
+      "sha256": "4c9691fea1d31f325645a9d86163cb92ff0097d7cd04cae4ab7d7aff05fa97cd",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/DATABASE_MIGRATION.md",
+      "bytes": 4033,
+      "sha256": "d4fc8a75abea38cb5878b78ff50cb584756c256380bf5d98d3a082496c3f6cbf",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/DATABASE_SETUP.md",
+      "bytes": 2781,
+      "sha256": "f4611d1315ae8d3760bcdd7792fc46e34f87af47f117836024b513c3c18da071",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/DEVELOPMENT.md",
+      "bytes": 2912,
+      "sha256": "473c792ea1eb56b303af09c3a8ddb287e2834061e171387127f5157be27ef7fc",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/ENVIRONMENT_VARIABLES.md",
+      "bytes": 2167,
+      "sha256": "9e82ce8b4a9441b528b534f8e954472b78b5dfc8a793268e624813028b4390d1",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/INSTALLATION.md",
+      "bytes": 2080,
+      "sha256": "b81f8e42486139922d9a0b150c13fc91ea70bfca273019b69784cf92437e62cb",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/LICENSE_OR_USAGE_NOTES.md",
+      "bytes": 836,
+      "sha256": "76084f525ce06beb9bda3c4dd137149585039f02da0f10363ad41a6a39b5a708",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/NFC_INTEGRATION.md",
+      "bytes": 2981,
+      "sha256": "b61b8b060da6c70ad97cc79f10f6767695e12ceb344a80d1e14989cff7da0c1f",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/PRODUCTION_DEPLOYMENT.md",
+      "bytes": 2890,
+      "sha256": "dfb7dda20cac08f16dc2e18846805a794a2fd7da2785f83ccd79ebb5b7b5f39b",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/PROJECT_ARCHITECTURE.md",
+      "bytes": 5442,
+      "sha256": "93fbb344b12bb55a2446dcf1074dbd0bccffc95d040941c872194039918e392d",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/PROJECT_README.md",
+      "bytes": 6760,
+      "sha256": "ef2ad249627b0806686f36992a2610b56ac103319fee51920a07d6e8ba019570",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/README.md",
+      "bytes": 3238,
+      "sha256": "5c6fe0381c205771a272950c6c2b1742affb307d6d634160e7677448b23ae60d",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/SECURITY.md",
+      "bytes": 2933,
+      "sha256": "82b3196c006293d93bd490b6ac54fd18a5ec9b01654805c4dc4ddd81f3ee3562",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/STORAGE_SETUP.md",
+      "bytes": 1494,
+      "sha256": "58581f38011b3283d100831b8d2536e278d6429787fc1efdfa6c24a7ff75484d",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/previous/TROUBLESHOOTING.md",
+      "bytes": 3332,
+      "sha256": "9e9d859d4f96af496e6e58357a8dcd1e2c812b7b5df9ec9e49af1eac8d00e954",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 1027,
+      "sha256": "072200e6d3fdcd4245fe18141687db77b5b3fe8a8b8d3c67525930bfcf9ba93b",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/backend-notes.md",
+      "bytes": 1378,
+      "sha256": "17029d08bfd475955929031bcce6ae9ed305fac63b8417f8e34fc07245738c13",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/database-functions-notes.md",
+      "bytes": 1115,
+      "sha256": "71ca940fe647b22aa9162a57b24980a777c54e609a0282415f568c48eec058ea",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/migrations/001_initial_schema.sql",
+      "bytes": 16108,
+      "sha256": "8c8a4b2a339ff212f4f216acff51716667cea764f7b88fc3b438c69f72a586c8",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/migrations/002_access_rules.sql",
+      "bytes": 7705,
+      "sha256": "088c5a15478cb6ae6658d33ef9f4892ab173b841c1e4fbc204688221d12966aa",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/policies-notes.md",
+      "bytes": 3184,
+      "sha256": "23f7c15b0b956ad8dcb19f06f332226d82c8334ecebe6bb17273fcaf34b9348c",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/previous-env-example.txt",
+      "bytes": 1004,
+      "sha256": "81ee0b450841670b181a9b4efec44c26c03dbc948601022cbd9e1f40c07e86be",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/previous-gitignore.txt",
+      "bytes": 312,
+      "sha256": "bfad73f18e76d0eda60861808a22cd3fb3fc340829d7daef95b0ac4b88faf89b",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/previous-package.json",
+      "bytes": 3597,
+      "sha256": "6e8b0d2f0fa7da26c4950d0add17785f0f4ed0025ed46c04bec487ff370905af",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/previous-relational-schema.sql",
+      "bytes": 16108,
+      "sha256": "8c8a4b2a339ff212f4f216acff51716667cea764f7b88fc3b438c69f72a586c8",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/relationships.md",
+      "bytes": 3350,
+      "sha256": "fc790930d9e46df66fd6f09dba399297a3ff45d3fcfccf0f9a3ad79f36839341",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/storage-notes.md",
+      "bytes": 1444,
+      "sha256": "cbd1feafde29a7ee95b7a08be2817ae45e54b666f3e8710c0018b88a6d8b5011",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/reference/triggers-notes.md",
+      "bytes": 1004,
+      "sha256": "049ade08bbc7bd9d22989e1d60c794f20bda871cb94f2caa685db392142db73d",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/SECURITY_AUDIT.md",
+      "bytes": 1380,
+      "sha256": "dfe2ec51b44d4c2b74550302e0d4c075872f8bb3bb00efd2d46cae3339ac5984",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "bytes": 2297,
+      "sha256": "26895a8852e50b09c549f6503e190e9148d719d6383241dbd6a66a7191448078",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "docs/VERCEL_DEPLOYMENT.md",
+      "bytes": 884,
+      "sha256": "da45d46ed4e153d435bc64c1fb9c4479c2795ba10174e38796c77183575b7576",
+      "category": "docs",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/components.json",
+      "bytes": 444,
+      "sha256": "73e1334afce0f20f01500532e3b63a7cc36238d8a05addef40c476fadf9dc349",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/eslint.config.js",
+      "bytes": 1578,
+      "sha256": "b0ac68c36cb81cba5bbdd537620b03762164ba276e338fdba73981318f011e60",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/index.html",
+      "bytes": 754,
+      "sha256": "acdc05dd5607da2880e006ef3727cd288c7a5c4e3dff2f590a9f9e0c79c00362",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/jsconfig.json",
+      "bytes": 583,
+      "sha256": "e73e9adf0fcd9194c496670efb5251825685314475c9548c3ec4d74056ccc75b",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "bytes": 349165,
+      "sha256": "9627d3de3369d34d576dbb9948c4cbb765ce4162fc3a49be15e5248a858aa623",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/package.json",
+      "bytes": 3318,
+      "sha256": "801d030d8283554bca917188cca3950d5ba7f0b3a5359fd3a1d092b2cf4cc171",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/postcss.config.js",
+      "bytes": 80,
+      "sha256": "190c877db466995bf1482f4a16abd06e04a89ede3119341e2a86ff96e1737b27",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/public/README.md",
+      "bytes": 544,
+      "sha256": "b9e810c90e83774108c05d8fff9cff0a30f084eee4367755654fe2dca7c16c54",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/api/supabase.js",
+      "bytes": 6576,
+      "sha256": "e16a8ed78e3174905b4f3aeed3ebf37b0cbfb948a9d20305a6d95c8b0c8347df",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/App.jsx",
+      "bytes": 5386,
+      "sha256": "0972ac9326d8af2b516797a9fd0bfb00e8a69bffb4beaab7c87a9a0fcd9114f3",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/AuthLayout.jsx",
+      "bytes": 955,
+      "sha256": "27191e5279ab7a6d30609f7954c64edf586ce11817ca50ca63ed03bd432629ce",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/cards/CardDialog.jsx",
+      "bytes": 5793,
+      "sha256": "429c4e83b296e9eb12afe888febf1577fb2bbf270761f957a890377e3e78c288",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ConfirmDialog.jsx",
+      "bytes": 1251,
+      "sha256": "5f013137c94e7e4ae493c633b8d10081d495402837e3e664838dba70177e06fa",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/dashboard/AdminDashboard.jsx",
+      "bytes": 10230,
+      "sha256": "ea122acf101ade23de521dd6a8d64a81afe9f99135c044106c88471f019212f1",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/dashboard/LeaderDashboard.jsx",
+      "bytes": 7277,
+      "sha256": "f4b583e9949466cd5e6bb0341b316176645d2a4a420190dd81343ee7502f8eaf",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/EmptyState.jsx",
+      "bytes": 672,
+      "sha256": "fb2d1890499ba6ba0a498db4e80d5b2898628c0bc0238d6e99205f60036ff0bb",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/export/ExportResult.jsx",
+      "bytes": 3988,
+      "sha256": "17f3f9e4b5baf707ec2ed6c571f18d98922184887eb2dd8e921589c0c38255c8",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/export/OptionPicker.jsx",
+      "bytes": 2707,
+      "sha256": "3f94a645584c844e89dff400a2930b9c228354c93d32a1c83a2f602953769733",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/export/OverviewGrid.jsx",
+      "bytes": 3362,
+      "sha256": "051ae54434af5347e94e10c1a842043e7515df05409d07151d1f8095e52d1b8e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/export/ProgressList.jsx",
+      "bytes": 1273,
+      "sha256": "7d1356a920132ce85683db87bbdcbf826720200b929abaaddb0db025c4da8d71",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/gate/ScanResult.jsx",
+      "bytes": 7739,
+      "sha256": "ab0c38b47afd1ce2c6598d1a38c8fa9851d2d10af846e8b7968c3482289371a4",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/GoogleIcon.jsx",
+      "bytes": 833,
+      "sha256": "4d5d7b5c6a368f8246fe088eaa158b2cd0872bfafa8e5c495ec39ebb697c4f6b",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/Layout.jsx",
+      "bytes": 7556,
+      "sha256": "e7d95d81e1bb0d4264006f22f81c9b5a83e7a6045725e8fc9400e23619028ea7",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/MfaFlow.jsx",
+      "bytes": 5015,
+      "sha256": "20459031aa57dd2f3a6997801f1c4f8166d9672c50bf5c661f43585fcff1902e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/MfaManage.jsx",
+      "bytes": 5891,
+      "sha256": "27448df4a613f3f3aa820a75493baa942963a49bd2c78e64a7cd47ae1a35cd79",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/MfaMethodSetup.jsx",
+      "bytes": 7944,
+      "sha256": "9c39ac646fb13380dadea8c729909582c0feaafc979af53cca5ea287c6b1ad6b",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/MfaParts.jsx",
+      "bytes": 12901,
+      "sha256": "a3d362a332fc695c02384b0e4621246fba05728636e2fca05428eaa4018d9e22",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/PageHeader.jsx",
+      "bytes": 548,
+      "sha256": "c50058b75ef2c4b31cc7e55b295454558ffcf572a29734e84774fc1e20c5daf1",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/permissions/PermissionDialog.jsx",
+      "bytes": 8930,
+      "sha256": "4014526419aaba26315e62fa332cd18615054cec2511ae552c2701b0ecb980e4",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/permissions/RevokeDialog.jsx",
+      "bytes": 5008,
+      "sha256": "fb431ac3912a45d1346443ab6b7aef53649c693998c5b03342ddaf3c6a2b3de4",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ProtectedRoute.jsx",
+      "bytes": 1069,
+      "sha256": "f1121449bc7f8f31b2ed2d4a6e0211c8d300319efd58919efdd313dc7b586068",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/RequireRole.jsx",
+      "bytes": 685,
+      "sha256": "1a9bd21833697e732e7abebad31f0310dd94e39f494691e98a1e39155474affe",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ScrollToTop.jsx",
+      "bytes": 805,
+      "sha256": "56f6ecc5d3f0bd692e7d4bb6d89f73ddac4148150718388ef8cf996a985f6138",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/snapshot/DataExportCard.jsx",
+      "bytes": 3430,
+      "sha256": "fefef17bfa054e0126bc45d8f1fa533d61a7ce19f69afb5c1397d7377e215f45",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/snapshot/FactsGrid.jsx",
+      "bytes": 3535,
+      "sha256": "bf201308b08d97ff4765be8151e194efc27efd7b10ae355906f0c04a94195879",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/snapshot/SectionCards.jsx",
+      "bytes": 4318,
+      "sha256": "a317ab7e9a67afea57845b022e4cfa98ff82f99ba6b958553183696a655c81f8",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/snapshot/SnapshotDialogs.jsx",
+      "bytes": 5885,
+      "sha256": "53ef8c717d7b606a8788ed795b6a8279cb567fd66fe1ab5c8fddeb1a52627605",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/snapshot/SnapshotHistory.jsx",
+      "bytes": 2261,
+      "sha256": "391bf39f0d206cab33e3e841bb14638e4e9ba800d73a9eb8fdc20362e32f4b8c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/snapshot/SnapshotProgress.jsx",
+      "bytes": 1650,
+      "sha256": "3d90aa24ba2d9c7dd09d1780ca1649b03cbde9d58f2f5d94d6dad923f21a29fd",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/snapshot/SnapshotResult.jsx",
+      "bytes": 5946,
+      "sha256": "ec116eed8cbdaa6078818bac03032b49661dcb1a2d5b01c8abb0e6ad3dd20707",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/StatCard.jsx",
+      "bytes": 1403,
+      "sha256": "efd7bbbaf71916bbd24ddf37465d1c612d7fc2260c1f22356d3855eb39b5dce9",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/StatusBadge.jsx",
+      "bytes": 1014,
+      "sha256": "ca909912a50b4c55e837584dde5629a80a516413f01525e31be4a7d370c348ae",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/students/BulkImportDialog.jsx",
+      "bytes": 6874,
+      "sha256": "e6ffe6022f68d7c0ea461f3391c732d4ad2f2d7f85e5ff02dc7e16e3c05ad0cd",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/students/import/ColumnMapper.jsx",
+      "bytes": 1451,
+      "sha256": "42bd10dc00157e798f7d1e47e2d82e3ca2459396d598b1783919b47d44e11444",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/students/import/ImportGuide.jsx",
+      "bytes": 3697,
+      "sha256": "a3c2fcd44f59d55bcbc70e9f9307c1c5fa174c96b35f0053a17676bfe4135071",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/students/import/ImportPreview.jsx",
+      "bytes": 2105,
+      "sha256": "055e9790582a17f0a7face23336de6fb37e002d6049054112a11b21976f7f8a6",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/students/StudentDrawer.jsx",
+      "bytes": 9718,
+      "sha256": "6e47370c7593989fabe6e29d185ce11f9b56291e8691716612e0324cb0b2d75e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/students/StudentFormDialog.jsx",
+      "bytes": 8674,
+      "sha256": "55c70d66442e7b407b7ef0232e87b018d3cba8db8264358201c5add946b92bff",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/students/StudentPickerDialog.jsx",
+      "bytes": 927,
+      "sha256": "5bb534d549919694cd16d53dec3039b9b20222f210abd5bd174d0f9ce8228668",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/students/StudentSearch.jsx",
+      "bytes": 4588,
+      "sha256": "9a1af506d134e6ebdae7812c3c7efb5c49826aa8d32f71f3bea732d218f0b0e5",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/accordion.jsx",
+      "bytes": 1615,
+      "sha256": "b47533b3783b8149550b8481e4ae93d54bdcbc51d434793c176b0aec5558ee1c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/alert-dialog.jsx",
+      "bytes": 3461,
+      "sha256": "a20098cdc2eb2b5915575d3f0fb7a3e8e6c1035c7eef77144f3fc389e0fdbda0",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/alert.jsx",
+      "bytes": 1335,
+      "sha256": "c5baf27fb6a4bf130236fa0f336c21084fee192e8215bb6b20c87436c27f3b38",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/aspect-ratio.jsx",
+      "bytes": 140,
+      "sha256": "08b0aa0b05efc573c7d63363c03e83d4b101bfeb54140764e96ddea30659cfcc",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/avatar.jsx",
+      "bytes": 1043,
+      "sha256": "703fb6852952bd039b68dc494c004eee1d835fa12647b851722ab9b6b3058b32",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/badge.jsx",
+      "bytes": 990,
+      "sha256": "380dcda78ff8fdd80c82b89cb7dd38ffd84c355735fc8f16300ff647e15988aa",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/breadcrumb.jsx",
+      "bytes": 2271,
+      "sha256": "4c0972765dc0212c5101446cb931db44b7db68a21ef9d7bc8a75c46f9bb96e42",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/button.jsx",
+      "bytes": 1679,
+      "sha256": "6c28699c64ff8c36ec5a2baf835d6bfa141cedeaf472b97d64671dac6cf7cbf8",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/calendar.jsx",
+      "bytes": 2851,
+      "sha256": "06e0c81497bda70ac24855b54fddd385557cbc3be8d8066a345bedbec551b3ee",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/card.jsx",
+      "bytes": 1440,
+      "sha256": "8ab6f42e722e9c51752ce2f14aabb2696bddc0b6818041fb8f313f670955c2c4",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/carousel.jsx",
+      "bytes": 4821,
+      "sha256": "55eb9456609f96f5c28c1fa35fe79554fc0ffab12883e3aceb041ff10e347e83",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/chart.jsx",
+      "bytes": 8639,
+      "sha256": "c4684b470cae53b857a08e5fe006d4406450a442a103858beb179ec810aba2b3",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/checkbox.jsx",
+      "bytes": 880,
+      "sha256": "b0260cb7767493d8273f5def1b7d32e844d068db5f5760258d333ae6ad88f0d8",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/collapsible.jsx",
+      "bytes": 329,
+      "sha256": "f4cdd104de29928bfcd40b865c7d08eed9157a537fbb8b5e6d0921f02b63cc04",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/command.jsx",
+      "bytes": 3897,
+      "sha256": "e7cea37aff49e211ffea1bf3ed67add6ce1ab29862e902aff739fcd11014f06f",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/context-menu.jsx",
+      "bytes": 5995,
+      "sha256": "5fe320cad9ee1833e9528f86e340f83f419f77790549f4cff083fad329e8dc4c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/dialog.jsx",
+      "bytes": 3228,
+      "sha256": "50a7cc4ae5ce0f2527662ed9742d35b8c4933d1629a2740b26890793aee00742",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/drawer.jsx",
+      "bytes": 2359,
+      "sha256": "3d2dce97d3f6bc5dfa887e87c6688228298526bfdc29a28f2edbd6c1dc2eb47a",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/dropdown-menu.jsx",
+      "bytes": 6157,
+      "sha256": "d36cd67e71781bbb03059b057b6f686445477a4275120359178729574398c465",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/form.jsx",
+      "bytes": 3141,
+      "sha256": "d899b071230c321acdb2996cbe02d84a46dd9825f81af1015f7e54c6b9ee211c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/hover-card.jsx",
+      "bytes": 1070,
+      "sha256": "3b49e533ad60995767a3419351642037438e8f27b62132115fc71115cf1fd0ad",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/image-helpers.js",
+      "bytes": 3196,
+      "sha256": "6c302bd1ac9ee28aa03a8a0cc6d9e926a93fb034f36e7148d6933d82b853009e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/image.jsx",
+      "bytes": 3996,
+      "sha256": "23653558c4971119743fb5f9844012b7e2536dd959c3eeba40bb942764142e17",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/input-otp.jsx",
+      "bytes": 1811,
+      "sha256": "78a437a82203c1d9d22d47db830bdc67d49d6473c5c28ad77634eeb8c399a649",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/input.jsx",
+      "bytes": 690,
+      "sha256": "4455aea152904f128df0ecd82047bbceb23e06ffcc9ccc7cbb3bcc87df5bcc4f",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/label.jsx",
+      "bytes": 525,
+      "sha256": "37c6425d2a5c798ade4e60f89f86054d703433a8977e12d796de2b5bb4e3d0b7",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/menubar.jsx",
+      "bytes": 6790,
+      "sha256": "5411f1b8221d9a34fc9b58f830642cfa3a33c776d0072014690e2f024515391d",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/navigation-menu.jsx",
+      "bytes": 4217,
+      "sha256": "a1f789747cb750329a33ee04c54209b044239a15ba200fb9d7da1f2ce6b73403",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/pagination.jsx",
+      "bytes": 2322,
+      "sha256": "1d519fc3ba1c8c6cf7f2d30c98739ecba2fa7af35cbc024d6793785e7a6d65c8",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/popover.jsx",
+      "bytes": 1166,
+      "sha256": "199cc7b3d810013867ae91305f0966b8a66526a1c13d10248c38ee1797d169db",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/progress.jsx",
+      "bytes": 667,
+      "sha256": "1ad2808d51c365f04f23a4e985b03274dcc30735d74db68e1f78332a6533859c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/radio-group.jsx",
+      "bytes": 1135,
+      "sha256": "10ced1e6932e4fe53d6c18201f50b8bb4b334b4372f01ce5f0993aa2a6bb9110",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/resizable.jsx",
+      "bytes": 1570,
+      "sha256": "4e74fb31b8321012570554dc8c55a58aacf1adcced2fdc43085c67ff96ce9773",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/responsive-image.jsx",
+      "bytes": 2427,
+      "sha256": "e15b3be64dd8d69183a64c052becafaa6b9a27472bf358edc9fced194e09ba5b",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/scroll-area.jsx",
+      "bytes": 1362,
+      "sha256": "3de4bed34be51a940243b0fbf8c6d9324ecb416a91a919d65ca18d15a7ba32a1",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/select.jsx",
+      "bytes": 4677,
+      "sha256": "15c7a0e4c45b655ffa8d3f3be8bdaab727a19fd6baa95b34056bf02c7254243e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/separator.jsx",
+      "bytes": 600,
+      "sha256": "2c82247abd573d0f4a93eb259166e3b778365b58c0d18921b4739d5ba4b29e7e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/sheet.jsx",
+      "bytes": 3549,
+      "sha256": "33f27d1b55925dbc354d0a61b0cbc6f977352da13f4df519f06e5b5bd9ed2d5c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/sidebar.jsx",
+      "bytes": 20643,
+      "sha256": "828bec5ac1ec715fe50deebae08a7da23f01e9b0dcb221b110e37de63eb22d3c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/skeleton.jsx",
+      "bytes": 227,
+      "sha256": "c5f32316d9f8feeba529bac6321766424067185afee5f29a15bb18145adaf1bc",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/slider.jsx",
+      "bytes": 914,
+      "sha256": "1761bfaa0a06480b76b31511e4a5c24903b407732e027fc11ad615dd3d93a562",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/sonner.jsx",
+      "bytes": 799,
+      "sha256": "f1309f953467d583202225d08414161fc3183758ac38c997249eb63686a27ba8",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/switch.jsx",
+      "bytes": 1025,
+      "sha256": "880e95637cc1d90ef4476f79114afd2fa7b5f6e5da1f49a70e0efc1f84aa0c8a",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/table.jsx",
+      "bytes": 2231,
+      "sha256": "301509bb8337184f1b299cb15b8d4f8ec8f0d3bbc17a2ffdf33ff58f7eaa444e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/tabs.jsx",
+      "bytes": 1529,
+      "sha256": "57591bdfb3fa931b06edcf4168b6881a79785c674ad0618003d12cd656072350",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/textarea.jsx",
+      "bytes": 587,
+      "sha256": "b64a8fabf495dd59dbfd23914334ffbdfa695f506a133370603a49eca1243f62",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/toast.jsx",
+      "bytes": 3915,
+      "sha256": "cf9d4869024d879c2e0c4122f74dd0d7cfc834c7377634a14e1bfc47db1d15e0",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/toaster.jsx",
+      "bytes": 785,
+      "sha256": "fc1bce32d9a45f5be28c67b486962b90eed76742f3c0995f5fb908ffc6bde3cd",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/toggle-group.jsx",
+      "bytes": 1284,
+      "sha256": "1c7566b9f2aa00f0afdf161527be90588a11386158dca55425ea0d8c0e3883e4",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/toggle.jsx",
+      "bytes": 1310,
+      "sha256": "e8fe6de52ef73d6fa868229ae7a21e681fb3088975847d6ee65a8387731c1c79",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/tooltip.jsx",
+      "bytes": 1091,
+      "sha256": "73e47a5dde6c55aca2e32e429ba95d8746ce2cca02cc718613f337b5bc9f5f19",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/use-responsive-image.jsx",
+      "bytes": 1469,
+      "sha256": "2bf5573b4688bea5f3edf76c68889737c8b8e0163b5fb4c3b4ab5da5715e25b9",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/ui/use-toast.jsx",
+      "bytes": 3379,
+      "sha256": "40f2839736597a3f7d54e4359a375c5991ce58eb341d8abb944874ac0dce9bbc",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/components/UserNotRegisteredError.jsx",
+      "bytes": 1592,
+      "sha256": "5cecb11fe2fb3a03a73e5845b5ee9d26c9255e80feda689b3dfc70822ba288f1",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/hooks/use-mobile.jsx",
+      "bytes": 545,
+      "sha256": "a136217739e79f9d02440e711b9bd1abb6adf60f1a83b45a39a009a09568ad1c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/hooks/use-size.jsx",
+      "bytes": 900,
+      "sha256": "9d9e943e8dadcc95a2be6c40c20dee85029c87b443ed1fa1c6104d10ae7b9bdc",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/hooks/useIdleLogout.js",
+      "bytes": 1013,
+      "sha256": "bc6d1145baa47268491d31233ce5f36db0899dd7c704eb2ef843190e2bfc8c86",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/hooks/useSettings.js",
+      "bytes": 1213,
+      "sha256": "f37a694cb21276ac3c7aee2de945bbf3db1c7177cf5bfbe771ca5fc5a79a9b6e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "bytes": 3044,
+      "sha256": "0406cc3fddfb250af7c27131642c24b6ab334cb94cf7fc2606368df094f86176",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/alerts.js",
+      "bytes": 5683,
+      "sha256": "a2fc95b2b370d6602f6b8b501fa5ce469dfdefe9fbe10edfc0276f9bac12d647",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/app-params.js",
+      "bytes": 275,
+      "sha256": "3377eff1e460df769483c49db282207602b7871697cecacf37d5baa97eaa472e",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/audit.js",
+      "bytes": 845,
+      "sha256": "25146894fc250d88a537f2618caf22c86d8a2c85873e090fb0d2971880d1f743",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/AuthContext.jsx",
+      "bytes": 3413,
+      "sha256": "5e2e43a54ff5b52375ce082d2225826bfecdb5cea0fd0beb9b31afe9f73e1aec",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/authMfa.js",
+      "bytes": 909,
+      "sha256": "2b0b3bd8c968a418faa9a562af216c4ef5202ac38b33d9daeff0b377e3a7a7af",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/authMfaFlow.js",
+      "bytes": 3756,
+      "sha256": "a3006a5448abad951a5009088819416552c3b0e87b868c621ff13af6e65c5497",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/authReturnTo.js",
+      "bytes": 1470,
+      "sha256": "945e12ab4a68e6166ddefbb9c91983d04e7b55db7bb2a3af628a192b95de01c9",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/csv.js",
+      "bytes": 882,
+      "sha256": "aaa0787bec0583d4e43eef14ddac9e662e714a607b92e98b39ba1a9b0f3e1f35",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/csvParse.js",
+      "bytes": 1732,
+      "sha256": "dc360e51423f94468afc9215f26e12c37f5d9933d22480273b517efb02c4a15c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/db.js",
+      "bytes": 895,
+      "sha256": "4acf76ea9e7b7525b70afd48221d8c844dfb9fa1968c07629ba1b2be92b61362",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/domain.js",
+      "bytes": 7346,
+      "sha256": "963cb5ea0f05bd7550ca5d0924382fee5a2649b58a3e40536c2231a36076a7d8",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/exportArchive.js",
+      "bytes": 23142,
+      "sha256": "14b35da135dadc185e8c3904a0638d70a2eb505be4f59f793eedbb7cbaa631f2",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/format.js",
+      "bytes": 1804,
+      "sha256": "c727536c045b29f003db78fea288ac732c787722776c5a0042efdf103d56d940",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/gateEngine.js",
+      "bytes": 15138,
+      "sha256": "de4b2ddd987f6a4a082cb06bf5cae707ce69ca0aa7a9ae218ef9cfe2a8754d01",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/navigation.js",
+      "bytes": 3363,
+      "sha256": "452dc5a39b926da8af924a1126e5513222a36ae090e261407209490710124476",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/PageNotFound.jsx",
+      "bytes": 3989,
+      "sha256": "1d4bef72ed436778ab056b1f426751fe3dc2fe458bbac7b95b1c668e26fe2358",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/queries.js",
+      "bytes": 5098,
+      "sha256": "475bbaff6b395b11f388716a62ce0620df8a880ab36e2dc73bc960769ef0472b",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/query-client.js",
+      "bytes": 197,
+      "sha256": "0a080b6d9a1ed9f5f32150d9e3faa928f955d2b8d6206831e2b1658e84612c92",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/snapshot/assemble.js",
+      "bytes": 33717,
+      "sha256": "1ba569b638e3cbb9e3dbba84f8b15ceb976060d3dd1e5a7b722b6142af0a7442",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/snapshot/docs.js",
+      "bytes": 29925,
+      "sha256": "7f0ff587a80e69a6417d6cba504fd459173e5036b49ece8b3266d509a14f688f",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/snapshot/facts.js",
+      "bytes": 14375,
+      "sha256": "75ca40e42ae277da26f2d2f8482cfbbfa869e5eacb05c821f5e9780bd0696799",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/snapshot/runSnapshot.js",
+      "bytes": 7511,
+      "sha256": "7dcd5ff84b7795ddd3ffffe9828b10fe20d4640f09fbe57ed6bb22baefb978eb",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/snapshot/supabase.js",
+      "bytes": 15875,
+      "sha256": "86db5c0ab07be6922225e996d29e1ca70072fd962cc5258fde3f57c16bfca9b5",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/status.js",
+      "bytes": 1661,
+      "sha256": "096a0795dbeee094ada9da98c7d1a9e562482e1e4584919f6e7463bf5359a2fe",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/studentId.js",
+      "bytes": 1685,
+      "sha256": "69061e004dd080aaf1f15c1d8a1b1724475baa1ff35b2fab19d44a4703c74daf",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/studentImport.js",
+      "bytes": 6938,
+      "sha256": "b1b72e89476d0b524c51c348ce2090362c13cf158af9f860bcd3f3f41be8b774",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/utils.js",
+      "bytes": 190,
+      "sha256": "4f592359765d69c32c3617700fa111af9a6a9cac8f18cb1987c25503a343c203",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/lib/zipWriter.js",
+      "bytes": 6143,
+      "sha256": "9f08f829adb1a221f72be5b7235416cc264a9291ecf58cc2afab17195ca08141",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/main.jsx",
+      "bytes": 189,
+      "sha256": "caa3bab80b647fbb53fccd2e80d6e190d45a4b06c92bf85e3968d87e8d891cec",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Alerts.jsx",
+      "bytes": 5955,
+      "sha256": "c5bff312d416cab26f9bac4baf9f7bcd321ab264ea718ad059dd53e7826ccb55",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Audit.jsx",
+      "bytes": 3586,
+      "sha256": "7df87cce892f376b36a1ab21de312a5ac327bbef38f923f63a261df139db8f64",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Cards.jsx",
+      "bytes": 8407,
+      "sha256": "bb4fb4c89a6abf9ba11ff09b5968ea5e7c3863a9e1eeb5ee55c00a688ca32596",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Checkpoints.jsx",
+      "bytes": 9128,
+      "sha256": "2e2f680758d0a67265356213b3fe5675dc4a5062bffa8814cd0a1f30728c83da",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Dashboard.jsx",
+      "bytes": 375,
+      "sha256": "3867d566abcffc52e61468fb85e717b21700f09c03361968ff1886be358946ce",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/ForgotPassword.jsx",
+      "bytes": 2524,
+      "sha256": "0537253a38d2a2c899d03f6cbcfd64c93908b6e3d988df3bf58054c491e9d7de",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/GateMode.jsx",
+      "bytes": 16611,
+      "sha256": "85ddba9bb69c8694923b2bae906d07ef849812308dbee4f5f9e42eece79977f7",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Login.jsx",
+      "bytes": 4544,
+      "sha256": "bcb4852bb8fe70bde8b69466205c3f43e0c8bdf6b14cce1ef601ca59a85322d9",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Logs.jsx",
+      "bytes": 7984,
+      "sha256": "e4bc9ee932ccb976ad67d29e60ccdea5b60ad3b02bb2e9e8f707bbce782a4b9a",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Mfa.jsx",
+      "bytes": 5635,
+      "sha256": "5f595159e536702a7b8079ae4b1579f5e6212309f85ef141b51f99bbbbd22bbe",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Monitor.jsx",
+      "bytes": 6504,
+      "sha256": "9a71785d333ab921f5cfa6cefece6f0983abc2e83dd7a94f4f3a713881647e2b",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/NoAccess.jsx",
+      "bytes": 1666,
+      "sha256": "d7e8092aad01ca1c4b6169788900bdfbe34709888c900ef45ed04fcad9eddb9d",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/OAuthConsent.jsx",
+      "bytes": 13424,
+      "sha256": "9ff2e4119b12b0f94cb1f6c136c337b88abdadb4b425fef0a88781fdf80724a2",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Permissions.jsx",
+      "bytes": 7585,
+      "sha256": "12452045d9dd549f866b09bf40d3f6bd201d0b62873749fcc600d232a44d5d48",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/ProjectExport.jsx",
+      "bytes": 9756,
+      "sha256": "a9066f501294da6166eba423ef59bbed5d414e764dc65253c175fe56c1863382",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/ProjectSnapshot.jsx",
+      "bytes": 7672,
+      "sha256": "9dcc5ecbf42d5bedebebd5b26ff15bcda853732536d9570e2ee79598d9d4ff2c",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Register.jsx",
+      "bytes": 7810,
+      "sha256": "08daeb35d9f72e4bb4993b9984aaadc73b8a8a88384d41978195f2c85c9e4585",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Reports.jsx",
+      "bytes": 10911,
+      "sha256": "e6fc24b951693ae09ea93b3d3855c20f899e65562ba91f648c3653548cff9711",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/ResetPassword.jsx",
+      "bytes": 3115,
+      "sha256": "6950c0d713eaa7f1b3defb710d49cd05fee04197e04003430fdf962f950735e0",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Settings.jsx",
+      "bytes": 21362,
+      "sha256": "5a77bdebb74d501e150e51cab3a7ef2d4574fc5f7cd13708806d46ffdac48e0f",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/StudentPortal.jsx",
+      "bytes": 11775,
+      "sha256": "48bcb34c7990a7ab9d6b6d10c9ce8c185b3bede8fd0ddddb5f6c4652ab049458",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Students.jsx",
+      "bytes": 9212,
+      "sha256": "88e708812ea68926ef1f3c035c0b081ce8b7acf071fbbbffa5be03c0f1283b00",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Users.jsx",
+      "bytes": 9159,
+      "sha256": "608462687aa2ca95c9e0796aa7e1fac93cf85be1072535c0daed1d7ac41818f1",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/pages/Verify.jsx",
+      "bytes": 8472,
+      "sha256": "ea28cb171025adf97b6728aef97c8a5b4844499b4d08e3c90b568b63f17ce0b2",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/src/utils/index.ts",
+      "bytes": 97,
+      "sha256": "1bd31d3e8630b19dcb1d92878a2501d5e29fc935eab48ec5d90e66c410cf7e1a",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/tailwind.config.js",
+      "bytes": 3019,
+      "sha256": "15fd78e531abf122d77ac1ff601f734dddf1e1f62a9b83ba771ee7b6826b62da",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "frontend/vite.config.js",
+      "bytes": 385,
+      "sha256": "0fe575cff48be27f0b77a2dde4c19a2db5ec59236dbee3bf0dc4a25e32edb531",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
+      "path": "package.json",
+      "bytes": 545,
+      "sha256": "e97a0d9f60277c32251dd24baf532444675abd3a8671e5ffffa6ef7c79cfe29b",
+      "category": "config",
+      "source": "migration"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2661,
+      "sha256": "73f5da3c09461ba78862088d5682b5b4decba1186f47a5c8171cc9fcebff489b",
+      "category": "config",
+      "source": "migration"
+    },
+    {
+      "path": "scripts/check-environment.mjs",
+      "bytes": 1186,
+      "sha256": "80869ea5e5d8655a46cc71fa143b2d562db48c793bf396d4e4e297708abe16f7",
+      "category": "scripts",
+      "source": "migration"
+    },
+    {
+      "path": "scripts/legacy/check-environment.js",
+      "bytes": 2666,
+      "sha256": "06773deae1774d54f84c4c7383d055dd7c063ed5599a1357b76a373fbed5be56",
+      "category": "scripts",
+      "source": "migration"
+    },
+    {
+      "path": "scripts/legacy/setup.js",
+      "bytes": 2259,
+      "sha256": "d707aa7798454ab18f5e243adf8734fe12565e6a1bf7ae59ba2d2c982bb49261",
+      "category": "scripts",
+      "source": "migration"
+    },
+    {
+      "path": "scripts/legacy/verify-export.js",
+      "bytes": 7186,
+      "sha256": "7cc1cdd3495ef7a2cd9cd4581d85b3e10740fb2e4824f95d8b06250680704ce1",
+      "category": "scripts",
+      "source": "migration"
+    },
+    {
+      "path": "scripts/README.md",
+      "bytes": 438,
+      "sha256": "f490850c5c902dec84f25c5f2835780c4d7eee829c734670d3c9e0b52abd7907",
+      "category": "scripts",
+      "source": "migration"
+    },
+    {
+      "path": "scripts/verify-snapshot.mjs",
+      "bytes": 1385,
+      "sha256": "d7f1f6272dc83ed40d9a2596deaf45734b84ad6c61aa8fd9a08a1d39756e0fe7",
+      "category": "scripts",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/config.toml",
+      "bytes": 790,
+      "sha256": "180ae8752350de36428f3b4433b7377d123b0ca138b4a33755e61a4a1a150e41",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/AppSetting.jsonc",
+      "bytes": 2005,
+      "sha256": "476be36450d94813b94381fc2cfff66ac9165a4c5efc93e705e3f222f43f5239",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/AuditLog.jsonc",
+      "bytes": 1235,
+      "sha256": "24d023eed0ad01aa2cfe64e308c508bd7e8d72f7e3f4c2601eaf063afa9cf21c",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/Checkpoint.jsonc",
+      "bytes": 1173,
+      "sha256": "b896262addb11244bfbc4d26c817fae9891c401e56315ae72c179f465857e73a",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/ExportArtifact.jsonc",
+      "bytes": 1399,
+      "sha256": "c38123352df1299667bebbf0384f540fc6d7829d48106c3c930c7a411a8d74c5",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/MovementRecord.jsonc",
+      "bytes": 2873,
+      "sha256": "91e01dd29265ddd0f2beb9c867a27be9f278d2ba5824ea2f1d9f9965a2b8f610",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/Notification.jsonc",
+      "bytes": 1541,
+      "sha256": "ab830916aa1f8d8e893fcab57d77daca49caf2424ddc521efda41f8a3a1baeff",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/NotificationSetting.jsonc",
+      "bytes": 1074,
+      "sha256": "329fcf26f6c5ebc4789414bbcc5b92ae76654ffc9c82730f0d49e7f71a7c6d85",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/RfidCard.jsonc",
+      "bytes": 2286,
+      "sha256": "2d0321e9aea488d46c3fd9d3569e7df2bcdad6b4ce67e8d7e1ee69f1402760f8",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/ScanEvent.jsonc",
+      "bytes": 2563,
+      "sha256": "fce1f798174860a8534383cd2dd293507e6c33e48619c47d1c33da8dc0082ac8",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/SecurityAlert.jsonc",
+      "bytes": 3067,
+      "sha256": "cb85a3ab4c193aab190a1ee521f137c895284cad5ce5faff4ee4d41581dd8706",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/Student.jsonc",
+      "bytes": 2617,
+      "sha256": "5c3fc7e916dfcf3a4ba3dd74b1029df6ee206fae28c996d399010d6b4ba25522",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/StudentPermission.jsonc",
+      "bytes": 3153,
+      "sha256": "48c5b57232795db254d1a2ea8159845e698e0abcfeb649d1f99ed18b843e7b78",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/entities/User.jsonc",
+      "bytes": 926,
+      "sha256": "0e55c75d1942be102614760054cc2e63f71d54c7fbd30b65c2e2d29b6d19bc9e",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/functions/invite-user/index.ts",
+      "bytes": 1985,
+      "sha256": "cd882515d432b6e464e4b6b3577f031716d6d107c39fc33027e72b4986f5327a",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/functions/README.md",
+      "bytes": 1022,
+      "sha256": "cad7afa3744e7f4465622f401e03a998106cef21195bdda9374b363a2627f108",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/functions/send-email/index.ts",
+      "bytes": 1620,
+      "sha256": "64b93ec553d246d5836cc6ac522d4387a4c405a4862ac9ff9bb259909991baa7",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/migrations/20260101000000_initial_schema.sql",
+      "bytes": 17091,
+      "sha256": "fbaf984d51de69e10ac4d2a7bc0ca2e103dc7919d0137dcf2ef5cc2a47b31fdd",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/migrations/20260101000100_rls_policies.sql",
+      "bytes": 15036,
+      "sha256": "cc259eca6b05666769b187d0fac7b7cf4a3863186fea8d4ccd250851f0ca60ed",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/migrations/20261226000000_supabase_runtime.sql",
+      "bytes": 934,
+      "sha256": "bdb7e818089135f0694556c5f3a7f15728b513d039222d0f290ba9f0d0c90e20",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/rls_policies.sql",
+      "bytes": 15036,
+      "sha256": "cc259eca6b05666769b187d0fac7b7cf4a3863186fea8d4ccd250851f0ca60ed",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/schema.sql",
+      "bytes": 17091,
+      "sha256": "fbaf984d51de69e10ac4d2a7bc0ca2e103dc7919d0137dcf2ef5cc2a47b31fdd",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/seed/app_defaults.sql",
+      "bytes": 519,
+      "sha256": "57ce5179dfd354eab088b2f37cb96289be21f1ea96a6241e39dbad4926fc13e1",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "supabase/seed/README.md",
+      "bytes": 1393,
+      "sha256": "97b5d188f7181950f8bc777839111cddb09f2dbe8b7ac2ef51d601316b550b52",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
+      "path": "tests/legacy/export.test.js",
+      "bytes": 4965,
+      "sha256": "2ae530562f54daca00bc22314714b0b991d8606fafc55fe80882285b6375d67a",
+      "category": "tests",
+      "source": "migration"
+    },
+    {
+      "path": "tests/legacy/README.md",
+      "bytes": 1606,
+      "sha256": "b44808afb30f2ef4f424ca3f8c4bab526bac0f00f44d39a7a73e26a826d6ed24",
+      "category": "tests",
+      "source": "migration"
+    },
+    {
+      "path": "tests/README.md",
+      "bytes": 692,
+      "sha256": "7f4cb118828516ddbfa0f41fbc254f91aac1f137bcd58e8451b528e3e0f7641f",
+      "category": "tests",
+      "source": "migration"
+    },
+    {
+      "path": "tests/snapshot.test.mjs",
+      "bytes": 3568,
+      "sha256": "2b57b27380b06eb3d18e94f906973719a66ab7cc5019dbc08bc4d3003d4f72c5",
+      "category": "tests",
+      "source": "migration"
+    },
+    {
+      "path": "vercel.json",
+      "bytes": 495,
+      "sha256": "fc45724324720d04807f27cea98d4c450e60df39fd858ae2b8a0168a33f154d8",
+      "category": "config",
+      "source": "migration"
+    },
+    {
+      "path": "VERIFICATION_REPORT.md",
+      "bytes": 3183,
+      "sha256": "a8b001c46cd89f297830ad1c1e7d76d3fdb7b042aa76514633c781875a0ac7d9",
+      "category": "config",
+      "source": "migration"
+    }
+  ]
+}

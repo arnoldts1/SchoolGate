@@ -1,0 +1,107 @@
+{
+  "name": "AppSetting",
+  "type": "object",
+  "properties": {
+    "school_name": {
+      "type": "string"
+    },
+    "logo_url": {
+      "type": "string"
+    },
+    "academic_year": {
+      "type": "string"
+    },
+    "timezone": {
+      "type": "string",
+      "default": "UTC"
+    },
+    "student_id_prefix": {
+      "type": "string",
+      "description": "ID keyword used to auto-generate student IDs, e.g. KH"
+    },
+    "student_id_digits": {
+      "type": "number",
+      "default": 5,
+      "description": "How many digits follow the keyword, e.g. 5 gives KH00001"
+    },
+    "alert_emails": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "permission_types": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "default_hours": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "default_short_hours": {
+      "type": "number",
+      "default": 2
+    },
+    "overdue_grace_minutes": {
+      "type": "number",
+      "default": 0
+    },
+    "session_timeout_minutes": {
+      "type": "number",
+      "default": 30
+    },
+    "scanner_terminator": {
+      "type": "string",
+      "enum": [
+        "enter",
+        "tab",
+        "none"
+      ],
+      "enumColors": [
+        "blue",
+        "blue",
+        "gray"
+      ],
+      "default": "enter"
+    },
+    "scanner_min_length": {
+      "type": "number",
+      "default": 4
+    },
+    "scanner_sound": {
+      "type": "boolean",
+      "default": true
+    },
+    "is_sample": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

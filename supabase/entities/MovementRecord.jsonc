@@ -1,0 +1,158 @@
+{
+  "name": "MovementRecord",
+  "type": "object",
+  "properties": {
+    "student_id": {
+      "type": "string"
+    },
+    "student_user_id": {
+      "type": "string"
+    },
+    "student_name": {
+      "type": "string"
+    },
+    "student_number": {
+      "type": "string"
+    },
+    "class_name": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "permission_id": {
+      "type": "string"
+    },
+    "permission_code": {
+      "type": "string"
+    },
+    "permission_type": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "departure_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expected_return_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "returned_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "open": {
+      "type": "boolean",
+      "default": true
+    },
+    "overdue": {
+      "type": "boolean",
+      "default": false
+    },
+    "overdue_minutes": {
+      "type": "number"
+    },
+    "departure_checkpoint_id": {
+      "type": "string"
+    },
+    "departure_checkpoint_name": {
+      "type": "string"
+    },
+    "return_checkpoint_id": {
+      "type": "string"
+    },
+    "return_checkpoint_name": {
+      "type": "string"
+    },
+    "departure_operator_id": {
+      "type": "string"
+    },
+    "departure_operator_name": {
+      "type": "string"
+    },
+    "return_operator_id": {
+      "type": "string"
+    },
+    "return_operator_name": {
+      "type": "string"
+    },
+    "is_sample": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "student_id",
+    "departure_at"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "gate_operator"
+          }
+        },
+        {
+          "data.student_user_id": "{{user.id}}"
+        }
+      ]
+    },
+    "create": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "gate_operator"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "leader"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_role": "gate_operator"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

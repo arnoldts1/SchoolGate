@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 214 40% 98%;
+    --foreground: 216 84% 52%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 72% 50%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 94% 33%;
+    --primary: 218 100% 22%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 32% 95%;
+    --secondary-foreground: 217 92% 29%;
+    --muted: 214 32% 96%;
+    --muted-foreground: 215 16% 46%;
+    --accent: 214 40% 94%;
+    --accent-foreground: 217 45% 20%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 58% 33%;
+    --success-foreground: 0 0% 100%;
+    --warning: 32 92% 44%;
+    --warning-foreground: 30 90% 12%;
+    --info: 214 82% 48%;
+    --info-foreground: 0 0% 100%;
+    --border: 214 26% 89%;
+    --input: 214 26% 89%;
+    --ring: 217 62% 30%;
+    --chart-1: 217 62% 28%;
+    --chart-2: 152 58% 40%;
+    --chart-3: 32 92% 50%;
+    --chart-4: 214 82% 58%;
+    --chart-5: 0 72% 58%;
+    --radius: 0.85rem;
+    --font-heading: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --sidebar-background: 217 62% 13%;
+    --sidebar-foreground: 213 30% 88%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 217 62% 16%;
+    --sidebar-accent: 217 48% 21%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 217 45% 22%;
+    --sidebar-ring: 213 80% 60%;
+  }
+
+  .dark {
+    --background: 217 45% 8%;
+    --foreground: 213 30% 94%;
+    --card: 217 44% 11%;
+    --card-foreground: 213 30% 94%;
+    --popover: 217 44% 11%;
+    --popover-foreground: 213 30% 94%;
+    --primary: 213 80% 60%;
+    --primary-foreground: 217 62% 12%;
+    --secondary: 217 40% 16%;
+    --secondary-foreground: 213 30% 94%;
+    --muted: 217 40% 16%;
+    --muted-foreground: 214 20% 65%;
+    --accent: 217 40% 18%;
+    --accent-foreground: 213 30% 94%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217 32% 22%;
+    --input: 217 32% 22%;
+    --ring: 213 80% 60%;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading tracking-tight;
+  }
+
+  ::selection {
+    @apply bg-primary/15;
+  }
+}
+
+@layer utilities {
+  .card-surface {
+    @apply rounded-2xl border border-border bg-card shadow-[0_1px_2px_rgba(15,32,53,0.04)];
+  }
+  .field-focus {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40 focus-visible:ring-offset-1;
+  }
+  .scroll-thin {
+    scrollbar-width: thin;
+  }
+}

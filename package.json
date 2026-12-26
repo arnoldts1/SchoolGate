@@ -1,0 +1,15 @@
+{
+  "name": "schoolgate-project",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SchoolGate complete project snapshot: frontend, Supabase resources and documentation",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "lint": "npm --prefix frontend run lint",
+    "test": "node --test tests/snapshot.test.mjs",
+    "verify": "node scripts/verify-snapshot.mjs",
+    "check-env": "node scripts/check-environment.mjs"
+  }
+}

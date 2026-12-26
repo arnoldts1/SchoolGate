@@ -1,0 +1,71 @@
+{
+  "name": "ExportArtifact",
+  "type": "object",
+  "properties": {
+    "label": {
+      "type": "string",
+      "description": "Human readable name of the stored export bundle"
+    },
+    "bundle_uri": {
+      "type": "string",
+      "description": "Private storage URI of the source bundle JSON"
+    },
+    "manifest_uri": {
+      "type": "string",
+      "description": "Private storage URI of the manifest (bundle without file contents)"
+    },
+    "bundle_size": {
+      "type": "number",
+      "description": "Size of the bundle in bytes"
+    },
+    "bundle_sha256": {
+      "type": "string"
+    },
+    "file_count": {
+      "type": "number"
+    },
+    "total_bytes": {
+      "type": "number",
+      "description": "Sum of the uncompressed project files"
+    },
+    "project_name": {
+      "type": "string"
+    },
+    "project_version": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "bundle_uri",
+    "manifest_uri"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
