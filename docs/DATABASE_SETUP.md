@@ -33,8 +33,13 @@ becomes one table with the same field names, plus `id`, `created_date`, `updated
 
 1. `supabase/schema.sql` (or `supabase/migrations/20260101000000_initial_schema.sql`)
 2. `supabase/rls_policies.sql` (or `supabase/migrations/20260101000100_rls_policies.sql`)
-3. `supabase/seed/app_defaults.sql` — development only, replace the values
-4. Your data, in dependency order (see `supabase/seed/README.md`)
+3. `supabase/migrations/20261226000100_authenticated_table_grants.sql` if the RLS migration was
+   already applied before the SQL grants were added
+4. `supabase/seed/app_defaults.sql` — development only, replace the values
+5. Your data, in dependency order (see `supabase/seed/README.md`)
+
+The grants let authenticated PostgREST requests reach the tables. They do **not** disable RLS;
+the policies continue to decide which rows and operations each user may access.
 
 ## Type mapping
 
@@ -61,3 +66,21 @@ Every field ending in `_id` is a reference to another table and is indexed. The 
   so a signed-in user cannot promote themselves.
 - Unique constraints are declared for `student.student_number` and `rfid_card.uid` because the gate
   resolves cards by UID and the registry by student number. Check your data before applying.
+
+## Promote the first administrator
+
+New signups intentionally receive the standard `user` role and do not become administrators
+automatically. A trusted Supabase project owner can promote the first administrator in the SQL
+Editor after signup and email verification. Replace the email below with the account's email:
+
+```sql
+insert into public.user_profile (id, email, full_name, role, staff_role)
+select id, email, coalesce(raw_user_meta_data->>'full_name', ''), 'admin', 'administrator'
+from auth.users
+where lower(email) = lower('admin@school.example')
+on conflict (id) do update
+set role = 'admin', staff_role = 'administrator';
+```
+
+This is a privileged bootstrap operation. Do not expose it through the browser or grant users
+permission to run it themselves.

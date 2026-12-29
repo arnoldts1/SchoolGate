@@ -3,31 +3,6 @@
 
 create extension if not exists "pgcrypto";
 
--- Role helpers. They read the profile row of the signed-in user, so every policy below is
--- evaluated by the database, never by the browser.
-create or replace function public.current_staff_role()
-returns text
-language sql
-stable
-security definer
-set search_path = public
-as $$
-  select coalesce((select p.staff_role from public.user_profile p where p.id = auth.uid()), 'none');
-$$;
-
-create or replace function public.is_admin()
-returns boolean
-language sql
-stable
-security definer
-set search_path = public
-as $$
-  select exists (
-    select 1 from public.user_profile p
-    where p.id = auth.uid() and (p.role = 'admin' or p.staff_role = 'administrator')
-  );
-$$;
-
 create or replace function public.touch_updated_date()
 returns trigger
 language plpgsql
@@ -94,6 +69,30 @@ create table if not exists public.user_profile (
   phone text,
   is_active boolean not null default true
 );
+
+-- These helpers reference user_profile, so define them only after its table exists.
+create or replace function public.current_staff_role()
+returns text
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select coalesce((select p.staff_role from public.user_profile p where p.id = auth.uid()), 'none');
+$$;
+
+create or replace function public.is_admin()
+returns boolean
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select exists (
+    select 1 from public.user_profile p
+    where p.id = auth.uid() and (p.role = 'admin' or p.staff_role = 'administrator')
+  );
+$$;
 
 comment on table public.user_profile is 'Application profile for every auth user. Replaces the platform User entity.';
 

@@ -5,7 +5,7 @@
     "architecture": "Static React single-page app talking to the Base44 platform SDK; no custom server"
   },
   "snapshot_folder": "SCHOOLGATE_COMPLETE_PROJECT_SNAPSHOT",
-  "generated_at": "2026-12-26T18:03:00.218Z",
+  "generated_at": "2026-12-29T07:44:31.794Z",
   "status": "migration-implementation-complete",
   "excludes": [
     "MANIFEST.json"
@@ -34,19 +34,12 @@
     "files_using_platform_sdk": 16
   },
   "totals": {
-    "files": 260,
-    "bytes": 1375355,
-    "generated": 259,
+    "files": 261,
+    "bytes": 1382043,
+    "generated": 260,
     "copied": 0
   },
   "files": [
-    {
-      "path": ".env.example",
-      "bytes": 584,
-      "sha256": "18df30a9b816c9bc4a31de77f92ed9f9e205da150c1fe31fe20066b3f677228b",
-      "category": "config",
-      "source": "migration"
-    },
     {
       "path": ".gitignore",
       "bytes": 120,
@@ -119,8 +112,8 @@
     },
     {
       "path": "docs/DATABASE_SETUP.md",
-      "bytes": 2807,
-      "sha256": "6024af52bc51c0fefe0320aebf3714d050173ff81b7ae02bba254caa479af8df",
+      "bytes": 3897,
+      "sha256": "733f2cb86e7dcf0107227641e71dd88c073279ce86131111d3baa435cc4a8aa7",
       "category": "docs",
       "source": "migration"
     },
@@ -413,8 +406,8 @@
     },
     {
       "path": "docs/SECURITY_AUDIT.md",
-      "bytes": 1380,
-      "sha256": "dfe2ec51b44d4c2b74550302e0d4c075872f8bb3bb00efd2d46cae3339ac5984",
+      "bytes": 1489,
+      "sha256": "8395c40e98d434c30e1ae83ffb73cae9e9bbf819d5e1bf08fcd81a389623a874",
       "category": "docs",
       "source": "migration"
     },
@@ -448,8 +441,8 @@
     },
     {
       "path": "frontend/index.html",
-      "bytes": 754,
-      "sha256": "acdc05dd5607da2880e006ef3727cd288c7a5c4e3dff2f590a9f9e0c79c00362",
+      "bytes": 818,
+      "sha256": "daa24e1b12b07f4d73548a56ab08ed8dcd244fde9cef6158f0bbc456378ac0f5",
       "category": "frontend",
       "source": "migration"
     },
@@ -482,6 +475,13 @@
       "source": "migration"
     },
     {
+      "path": "frontend/public/manifest.webmanifest",
+      "bytes": 173,
+      "sha256": "cb89b154d4e587afa37946c9b71862a97dcbf83e226f3d77b79d130f1c1957d8",
+      "category": "frontend",
+      "source": "migration"
+    },
+    {
       "path": "frontend/public/README.md",
       "bytes": 544,
       "sha256": "b9e810c90e83774108c05d8fff9cff0a30f084eee4367755654fe2dca7c16c54",
@@ -490,15 +490,15 @@
     },
     {
       "path": "frontend/src/api/supabase.js",
-      "bytes": 6576,
-      "sha256": "e16a8ed78e3174905b4f3aeed3ebf37b0cbfb948a9d20305a6d95c8b0c8347df",
+      "bytes": 6652,
+      "sha256": "aaf27f5e0a4d1e1060aef2fb2831fcf1d616102c9531c826ae2f8474d111d341",
       "category": "frontend",
       "source": "migration"
     },
     {
       "path": "frontend/src/App.jsx",
-      "bytes": 5386,
-      "sha256": "0972ac9326d8af2b516797a9fd0bfb00e8a69bffb4beaab7c87a9a0fcd9114f3",
+      "bytes": 5791,
+      "sha256": "0db63f761912926b88ba89833d554b3a4ef1ee85390b5338097317d6d4a6e8b7",
       "category": "frontend",
       "source": "migration"
     },
@@ -1218,8 +1218,8 @@
     },
     {
       "path": "frontend/src/lib/AuthContext.jsx",
-      "bytes": 3413,
-      "sha256": "5e2e43a54ff5b52375ce082d2225826bfecdb5cea0fd0beb9b31afe9f73e1aec",
+      "bytes": 5056,
+      "sha256": "18c7f18d3560702aeef31f24fabdccbcd76ddd4ce198e8bdbe2d2defdae99a5e",
       "category": "frontend",
       "source": "migration"
     },
@@ -1596,8 +1596,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2661,
-      "sha256": "73f5da3c09461ba78862088d5682b5b4decba1186f47a5c8171cc9fcebff489b",
+      "bytes": 2717,
+      "sha256": "c568844dd5584cbb52fa1c346db0feb2e00965c724d36203d42b50d24f8e024a",
       "category": "config",
       "source": "migration"
     },
@@ -1764,15 +1764,15 @@
     },
     {
       "path": "supabase/migrations/20260101000000_initial_schema.sql",
-      "bytes": 17091,
-      "sha256": "fbaf984d51de69e10ac4d2a7bc0ca2e103dc7919d0137dcf2ef5cc2a47b31fdd",
+      "bytes": 17033,
+      "sha256": "fd984c16d855aa2b00770c01aed209bcbcc87d6dcc57db405f27a5a36a017cf0",
       "category": "supabase",
       "source": "migration"
     },
     {
       "path": "supabase/migrations/20260101000100_rls_policies.sql",
-      "bytes": 15036,
-      "sha256": "cc259eca6b05666769b187d0fac7b7cf4a3863186fea8d4ccd250851f0ca60ed",
+      "bytes": 15603,
+      "sha256": "813482695c645bc72cbeb4cbfe306a115ad1636ff0aaa87dc85dda8d0daeec1e",
       "category": "supabase",
       "source": "migration"
     },
@@ -1784,16 +1784,23 @@
       "source": "migration"
     },
     {
+      "path": "supabase/migrations/20261226000100_authenticated_table_grants.sql",
+      "bytes": 592,
+      "sha256": "ffe71387be313fffc95478f87644b2ca82ecf62ea574438f2f6667e5b5d59118",
+      "category": "supabase",
+      "source": "migration"
+    },
+    {
       "path": "supabase/rls_policies.sql",
-      "bytes": 15036,
-      "sha256": "cc259eca6b05666769b187d0fac7b7cf4a3863186fea8d4ccd250851f0ca60ed",
+      "bytes": 15603,
+      "sha256": "813482695c645bc72cbeb4cbfe306a115ad1636ff0aaa87dc85dda8d0daeec1e",
       "category": "supabase",
       "source": "migration"
     },
     {
       "path": "supabase/schema.sql",
-      "bytes": 17091,
-      "sha256": "fbaf984d51de69e10ac4d2a7bc0ca2e103dc7919d0137dcf2ef5cc2a47b31fdd",
+      "bytes": 17033,
+      "sha256": "fd984c16d855aa2b00770c01aed209bcbcc87d6dcc57db405f27a5a36a017cf0",
       "category": "supabase",
       "source": "migration"
     },
@@ -1834,8 +1841,8 @@
     },
     {
       "path": "tests/snapshot.test.mjs",
-      "bytes": 3568,
-      "sha256": "2b57b27380b06eb3d18e94f906973719a66ab7cc5019dbc08bc4d3003d4f72c5",
+      "bytes": 5614,
+      "sha256": "88f3965d6f39cc485ca90d47b24d204ae0c3b6bd39e9748d2da711477dc2f89c",
       "category": "tests",
       "source": "migration"
     },

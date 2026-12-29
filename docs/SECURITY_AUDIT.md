@@ -8,6 +8,7 @@ The migrated code uses Supabase Auth and the publishable browser key only. Supab
 
 - Browser code contains no Supabase service-role key or email-provider key.
 - Supabase session persistence and auth-state restoration are implemented.
+- Auth sessions use per-tab `sessionStorage`: a refresh keeps the session, while closing the tab clears it.
 - Database role checks are not replaced by browser-only role checks.
 - Audit log updates and deletes are rejected by database triggers.
 - The `project-snapshots` bucket is private and its migration creates administrator-only storage read access.

@@ -46,7 +46,7 @@ const STAFF = ['administrator', 'leader'];
 const ALL_STAFF = ['administrator', 'leader', 'gate_operator'];
 
 const AuthenticatedApp = () => {
-  const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
+  const { isLoadingAuth, isLoadingPublicSettings, authError, checkUserAuth } = useAuth();
 
   // Show loading spinner while checking app public settings or auth
   if (isLoadingPublicSettings || isLoadingAuth) {
@@ -61,10 +61,17 @@ const AuthenticatedApp = () => {
   if (authError) {
     if (authError.type === 'user_not_registered') {
       return <UserNotRegisteredError />;
-    } else if (authError.type === 'auth_required') {
-      // Redirect to login automatically
-      navigateToLogin();
-      return null;
+    }
+    if (authError.type === 'profile_error' || authError.type === 'profile_missing') {
+      return (
+        <div className="fixed inset-0 flex items-center justify-center p-6">
+          <div className="max-w-md space-y-4 text-center">
+            <h1 className="text-xl font-semibold">SchoolGate profile unavailable</h1>
+            <p className="text-sm text-muted-foreground">{authError.message}</p>
+            <button className="text-primary underline" onClick={checkUserAuth}>Retry</button>
+          </div>
+        </div>
+      );
     }
   }
 

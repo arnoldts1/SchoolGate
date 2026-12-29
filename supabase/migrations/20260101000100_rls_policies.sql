@@ -234,3 +234,22 @@ drop policy if exists user_profile_update on public.user_profile;
 create policy user_profile_update on public.user_profile for update to authenticated using (id = auth.uid() or public.is_admin()) with check (id = auth.uid() or public.is_admin());
 drop policy if exists user_profile_delete on public.user_profile;
 create policy user_profile_delete on public.user_profile for delete to authenticated using (public.is_admin());
+
+-- SQL privileges permit authenticated requests to reach the tables; RLS policies above remain
+-- the row- and operation-level authorization boundary.
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on table
+  public.app_setting,
+  public.audit_log,
+  public.checkpoint,
+  public.export_artifact,
+  public.movement_record,
+  public.notification,
+  public.notification_setting,
+  public.rfid_card,
+  public.scan_event,
+  public.security_alert,
+  public.student,
+  public.student_permission,
+  public.user_profile
+to authenticated;
